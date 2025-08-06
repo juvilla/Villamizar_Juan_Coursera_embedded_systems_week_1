@@ -1,4 +1,5 @@
-/******************************************************************************
+
+/**********
  * Copyright (C) 2017 by Alex Fosdick - University of Colorado
  *
  * Redistribution, modification or use of this software in source or binary
@@ -7,34 +8,114 @@
  * software. Alex Fosdick and the University of Colorado are not liable for any
  * misuse of this material. 
  *
- *****************************************************************************/
+ *********/
 /**
- * @file <Add File Name> 
- * @brief <Add Brief Description Here >
+ * @file <stats.h> 
+ * @brief <header file for week 1 Application Assignment >
  *
- * <Add Extended Description Here>
+ * <contains the declaration of print_statistics,void print_array,find_median,find_mean and find_maximum funtions>
  *
  * @author <Add FirsName LastName>
  * @date <Add date >
  *
  */
-#ifndef __STATS_H__
-#define __STATS_H__
+#ifndef STATS_H
+#define STATS_H
 
 /* Add Your Declarations and Function Comments here */ 
 
 /**
- * @brief <Add Brief Description of Function Here>
+ * @brief <A function that prints the statistics of an array including minimum, maximum, mean, and median.>
  *
- * <Add Extended Description Here>
+ * <Calculate the minimum, maximum, mean and median using the find_minimum, find_maximum, find_mean and find_median  functions
+ * then prints the data using an organized format>
+ * 
+ * @param <array_pointer> <its the pointer to the entry array>
+ * @param <array_length> <its the length of the entry array>
  *
- * @param <Add InputName> <add description here>
- * @param <Add InputName> <add description here>
- * @param <Add InputName> <add description here>
- * @param <Add InputName> <add description here>
+ * @return <this functions returns nothing, only print the statistics>
+ */
+
+void print_statistics(unsigned char *array_pointer, unsigned int array_length);
+
+/**
+ * @brief <Given an array of data and a length, prints the array to the screen>
+ *
+ * <prints every element inside of a given array using a for cicle and the array length>
+ *
+ * @param <array_pointer> <its the pointer to the entry array>
+ * @param <array_length> <its the length of the entry array>
+ *
+ * @return <this functions returns nothing, only prints the elements inside of the entry array>
+ */
+
+
+void print_array(unsigned char *array_pointer, unsigned int array_length);
+
+/**
+ * @brief <Given an array of data and a length, returns the median value>
+ *
+ * <claculates the median value>
+ *
+ * @param <array_pointer> <its the pointer to the entry array>
+ * @param <array_length> <its the length of the entry array>
+ *
+ * @return <returns the median value as an unsigned char>
+ */
+
+unsigned char find_median(unsigned char *array_pointer, unsigned int array_length);
+
+/**
+ * @brief <Given an array of data and a length, returns the mean>
+ *
+ * <calculates the mean value>
+ *
+ * @param <array_pointer> <its the pointer to the entry array>
+ * @param <array_length> <its the length of the entry array>
+ *
+ * @return <returns the mean value as an unsigned char>
+ */
+
+unsigned char find_mean(unsigned char *array_pointer, unsigned int array_length);
+
+/**
+ * @brief <Given an array of data and a length, returns the maximum>
+ *
+ * <calculates the maximum value betwen all of the elements inside the array of data>
+ *
+ * @param <array_pointer> <its the pointer to the entry array>
+ * @param <array_length> <its the length of the entry array>
+ *
+ * @return <returns the maximum value as an unsigned char>
+ */
+
+unsigned char find_maximum(unsigned char *array_pointer, unsigned int array_length);
+
+/**
+ * @brief <Given an array of data and a length, returns the minimum>
+ *
+ * <calculates the minimum value betwen all of the elements inside the array of data>
+ *
+ * @param <array_pointer> <its the pointer to the entry array>
+ * @param <array_length> <its the length of the entry array>
  *
  * @return <Add Return Informaiton here>
  */
 
+unsigned char find_minimum(unsigned char *array_pointer, unsigned int array_size);
 
-#endif /* __STATS_H__ */
+/**
+ * @brief <Given an array of data and a length, sorts the array from largest to smallest.
+ *   (The zeroth Element should be the largest value, and the last element (n-1) should be the smallest value. )>
+ *
+ * <sort all the values inside of the array of data and organizes them from the minimum value to the maximum value>
+ *
+ * @param <array_pointer> <its the pointer to the entry array>
+ * @param <array_length> <its the length of the entry array>
+ *
+ * @return <returns the entry array of data, sorted form the minimum value to the maximum value>
+ */
+
+void sort_array(unsigned char *array_pointer, unsigned int array_length);
+
+#endif /* STATS_H */

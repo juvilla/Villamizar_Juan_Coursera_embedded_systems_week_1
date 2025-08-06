@@ -36,8 +36,26 @@ void main() {
                                 7,  87, 250, 230,  99,   3, 100,  90};
 
   /* Other Variable Declarations Go Here */
+
   /* Statistics and Printing Functions Go Here */
+
 
 }
 
 /* Add other Implementation File Code Here */
+
+void print_statistics(unsigned char *array_pointer, unsigned int array_length){}
+
+void print_array(unsigned char *array_pointer, unsigned int array_length){}
+
+unsigned char find_median(unsigned char *array_pointer, unsigned int array_length){}
+
+unsigned char find_mean(unsigned char *array_pointer, unsigned int array_length){}
+
+unsigned char find_maximum(unsigned char *array_pointer, unsigned int array_length){}
+
+unsigned char find_minimum(unsigned char *array_pointer, unsigned int array_size){}
+
+void sort_array(unsigned char *array_pointer, unsigned int array_length){}
+
+
