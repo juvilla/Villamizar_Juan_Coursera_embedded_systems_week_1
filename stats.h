@@ -108,12 +108,12 @@ unsigned char find_minimum(unsigned char *array_pointer, unsigned int array_size
  * @brief <Given an array of data and a length, sorts the array from largest to smallest.
  *   (The zeroth Element should be the largest value, and the last element (n-1) should be the smallest value. )>
  *
- * <sort all the values inside of the array of data and organizes them from the minimum value to the maximum value>
+ * <sort all the values inside of the array of data and organizes them from the maximum value to the minimum value>
  *
  * @param <array_pointer> <its the pointer to the entry array>
  * @param <array_length> <its the length of the entry array>
  *
- * @return <returns the entry array of data, sorted form the minimum value to the maximum value>
+ * @return <returns the entry array of data, sorted form the maximum value to the minimum value>
  */
 
 void sort_array(unsigned char *array_pointer, unsigned int array_length);
