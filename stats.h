@@ -16,7 +16,7 @@
  * <contains the declaration of print_statistics,void print_array,find_median,find_mean and find_maximum funtions>
  *
  * @author <Juan Villamizar>
- * @date <5/08/2025 >
+ * @date <26/08/2025 >
  *
  */
 #ifndef STATS_H
