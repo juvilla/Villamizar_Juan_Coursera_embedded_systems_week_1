@@ -15,8 +15,8 @@
  *
  * <contains the declaration of print_statistics,void print_array,find_median,find_mean and find_maximum funtions>
  *
- * @author <Add FirsName LastName>
- * @date <Add date >
+ * @author <Juan Villamizar>
+ * @date <5/08/2025 >
  *
  */
 #ifndef STATS_H
@@ -99,10 +99,10 @@ unsigned char find_maximum(unsigned char *array_pointer, unsigned int array_leng
  * @param <array_pointer> <its the pointer to the entry array>
  * @param <array_length> <its the length of the entry array>
  *
- * @return <Add Return Informaiton here>
+ * @return <returns the minimum value as an unsigned char>
  */
 
-unsigned char find_minimum(unsigned char *array_pointer, unsigned int array_size);
+unsigned char find_minimum(unsigned char *array_pointer, unsigned int array_length);
 
 /**
  * @brief <Given an array of data and a length, sorts the array from largest to smallest.
@@ -113,7 +113,7 @@ unsigned char find_minimum(unsigned char *array_pointer, unsigned int array_size
  * @param <array_pointer> <its the pointer to the entry array>
  * @param <array_length> <its the length of the entry array>
  *
- * @return <returns the entry array of data, sorted form the maximum value to the minimum value>
+ * @return <this functions returns nothing, sorts the values of the array of data, from the maximum value to the minimum value>
  */
 
 void sort_array(unsigned char *array_pointer, unsigned int array_length);
